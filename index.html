@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>НАВЬ — за душой в самую чащу</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #030407; overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+  }
+  canvas { image-rendering: auto; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<!-- classic scripts, one shared scope, no build step: open and play -->
+<script src="src/settings.js"></script>
+<script src="src/rng.js"></script>
+<script src="src/cards.js"></script>
+<script src="src/spirits.js"></script>
+<script src="src/combat.js"></script>
+<script src="src/run.js"></script>
+<script src="src/art.js"></script>
+<script src="src/sfx.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
