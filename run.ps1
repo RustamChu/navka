@@ -6,7 +6,13 @@
 #  Устанавливать нечего: игра - обычная HTML-страница,
 #  скрипт просто открывает её в вашем браузере.
 # ============================================================
-$ErrorActionPreference = "Stop"
+$ErrorActionPreference = "Continue"
+trap {
+    Write-Host ""
+    Write-Host ("  Ошибка: " + $_.Exception.Message) -ForegroundColor Red
+    Read-Host "Нажмите Enter, чтобы закрыть"
+    exit 1
+}
 
 # скрипт нужно запускать файлом, а не вставлять его текст в консоль
 if ([string]::IsNullOrEmpty($PSScriptRoot)) {
